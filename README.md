@@ -1,4 +1,3 @@
-```mermaid
 graph TB
     %% Центральные понятия
     Person[Человек]
@@ -41,7 +40,7 @@ graph TB
     Sale[Продажа]
     
     %% Конкретные экземпляры
-    Tatarstan-Premium[Татарстан-Премиум]
+    Tatarstan_Premium[Татарстан-Премиум]
     Kazan[Казань-Пассажирская]
     Almetyevsk[Альметьевская]
     GalimovaLR[Галимова Л.Р.]
@@ -66,7 +65,7 @@ graph TB
     ArrivalStation -->|часть| Route
     
     %% Экземпляры
-    Tatarstan-Premium -.->|например| Train
+    Tatarstan_Premium -.->|например| Train
     Kazan -.->|например| DepartureStation
     Almetyevsk -.->|например| ArrivalStation
     GalimovaLR -.->|например| Cashier
@@ -91,13 +90,10 @@ graph TB
     Booking -->|результат| Ticket
     Passenger -->|осуществляет| Payment
     Payment -->|для| Ticket
-    Cashier -->|осуществляет| Sale
-    Sale -->|результат| Ticket
     
-    style Person fill:#11587d
-    style Passenger fill:#a82828
-    style Cashier fill:#6c2470
-    style Ticket fill:#663915
-    style Train fill:#137013
-    style Station fill:#70680a
-```
+    style Person fill:#5cbced,stroke:#000,stroke-width:1px
+    style Passenger fill:#e86675,stroke:#000,stroke-width:1px
+    style Cashier fill:#bf66e8,stroke:#000,stroke-width:1px
+    style Ticket fill:#e8ae66,stroke:#000,stroke-width:1px
+    style Train fill:#6ae866,stroke:#000,stroke-width:1px
+    style Station fill:#66e8ca,stroke:#000,stroke-width:1px
